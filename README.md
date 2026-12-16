@@ -46,3 +46,8 @@ proyecto-final-cammesa/
 ├── README.md
 ├── notebook.ipynb
 └── data/
+
+```
+## Ejecucion del notebook
+- Las primeras dos celdas corresponden a la carga de archivos y librerias, ejecutar estas primero
+- Cada archivo se analiza, limpia, explora y visualiza por orden, asi estan ordenadas las celdas
