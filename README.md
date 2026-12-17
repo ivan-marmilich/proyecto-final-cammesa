@@ -49,5 +49,4 @@ proyecto-final-cammesa/
 
 ```
 ## Ejecucion del notebook
-- Las primeras dos celdas corresponden a la carga de archivos y librerias, ejecutar estas primero
-- Cada archivo se analiza, limpia, explora y visualiza por orden, asi estan ordenadas las celdas
+- Ejecutar celda por orden, de arriba hacia abajo, ya qué en las primeras celdas se encuentra el codigo correspondiente a la carga y limpieza de archivos.
